@@ -58,3 +58,5 @@ new: true → gives the latest incremented value
   // Return the updated sequence value
   return counter.seq;
 };
+
+export default getNextSequence;

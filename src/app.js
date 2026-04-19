@@ -1,5 +1,6 @@
 // Import the Express framework
 import express from "express";
+import urlRoutes from "./routes/url.routes.js";
 
 // Create an Express application instance
 const app = express();
@@ -8,6 +9,7 @@ const app = express();
 // This allows us to access request body data using req.body
 app.use(express.json());
 
+app.use("/api/url", urlRoutes);
 // Define a route for GET requests to the root URL "/"
 // When someone visits "/", this function will run
 app.get("/", (req, res) => {
